@@ -1,0 +1,9 @@
+export const MAX_CAPACITY = 20;
+
+export const TIME_SLOTS = [
+  "10:00",
+  "12:00",
+  "14:00",
+  "18:00",
+  "20:00",
+];
